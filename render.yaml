@@ -3,7 +3,7 @@ services:
     name: conta-clara-preview-eduardo-1206
     runtime: node
     plan: free
-    buildCommand: unzip -oq conta-clara-preview-source.zip -d . && npm ci && npm run build
+    buildCommand: npm ci && npm run build
     startCommand: npm start
     healthCheckPath: /api/health
     envVars:
