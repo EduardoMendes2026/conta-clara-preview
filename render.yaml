@@ -1,0 +1,31 @@
+services:
+  - type: web
+    name: conta-clara-preview-eduardo-1206
+    runtime: node
+    plan: free
+    buildCommand: npm ci && npm run build
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: NODE_VERSION
+        value: 24.22.1
+      - key: DATABASE_PATH
+        value: /tmp/conta-clara-preview.db
+      - key: SESSION_SECRET
+        generateValue: true
+      - key: COOKIE_SECURE
+        value: "true"
+      - key: APP_PUBLIC_URL
+        value: https://conta-clara-preview-eduardo-1206.onrender.com
+      - key: CORS_ORIGIN
+        value: https://conta-clara-preview-eduardo-1206.onrender.com
+      - key: WAAKG_BASE_URL
+        value: ""
+      - key: WAAKG_API_KEY
+        value: ""
+      - key: WAAKG_SESSION_ID
+        value: ""
+      - key: WAAKG_WEBHOOK_SECRET
+        value: ""
