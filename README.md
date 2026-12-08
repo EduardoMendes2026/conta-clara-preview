@@ -113,3 +113,4 @@ Decisões implementadas:
 2. **Banco de dados:** o SQLite com WAL atende muito bem uso pessoal e pequenos ambientes self-hosted; para escala multi-instância, recomenda-se migrar o schema para PostgreSQL.
 3. **Interpretação de áudio/imagens:** o parser atual trata mensagens de texto em português do Brasil; transcrição de áudio ou OCR de comprovantes pode ser adicionada no futuro como pré-processador antes de `parseFinancialMessage`.
 4. **Rate limiting em memória:** adequado para instância única; em múltiplas réplicas, migre para Redis.
+# financias-clara
